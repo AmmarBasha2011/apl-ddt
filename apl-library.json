@@ -3,7 +3,7 @@
  "package": "ddt",
  "version": "1.0.0",
  "title": "مكتبة ddt للغة APL",
- "description": "مكتبة ddt للغة APL. كلمات عربية للغة APL تلف حزمة ddt.",
+ "description": "اختبارات موجّهة بالبيانات بأسماء عربية: تغذية الحالات وقراءتها من الملفات.",
  "entry": "ddt_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
