@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة ddt للغة APL
 
 مكتبة ddt للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `ddt`.
